@@ -9,9 +9,7 @@ https://download.blender.org/ED/ED_1024.avi
 https://download.blender.org/peach/trailer/trailer_1080p.mov
 #EXTINF:-1 tvg-name="Sintel" group-title="Bandes-annonces (Blender Foundation, CC BY)",Sintel - bande-annonce (2010)
 https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
-#EXTINF:-1 tvg-id="apple.bipbop" tvg-name="Apple Bip Bop" group-title="Flux de test publics",Apple Bip Bop (HLS)
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
-#EXTINF:-1 tvg-id="apple.bipbop169" tvg-name="Apple Bip Bop 16:9" group-title="Flux de test publics",Apple Bip Bop 16:9 (HLS)
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
-#EXTINF:-1 tvg-id="mux.test" tvg-name="Mux Test" group-title="Flux de test publics",Mux - flux de test (HLS)
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="unified.live" tvg-name="Mire en direct" group-title="Flux de test publics",Mire en direct (Unified Streaming)
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="unified.scte35" tvg-name="Mire en direct 2" group-title="Flux de test publics",Mire en direct 2 (Unified Streaming)
+https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
