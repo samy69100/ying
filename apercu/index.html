@@ -50,7 +50,7 @@ header.top{position:sticky;top:12px;z-index:10;margin:12px auto 0;width:min(1120
 @media(max-width:720px){.top nav a{display:none}}
 
 main{width:min(1120px,calc(100% - 32px));margin:0 auto}
-section{padding:72px 0}
+section{padding:48px 0}
 
 /* En-tête plein écran */
 .hero{min-height:min(calc(100vh - 70px),860px);display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:40px}
@@ -105,6 +105,9 @@ h1,h2,p,li{overflow-wrap:break-word}
 .plan ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .plan li{display:flex;gap:10px}
 .plan li b{color:var(--green);flex:none}
+.plan .family-note{margin:-10px 0 18px;color:var(--green);font-weight:600;font-size:15px}
+.plan li.family{font-weight:600;color:var(--ink)}
+.plan li.family .fam{flex:none;width:22px;height:22px;fill:var(--green);margin-top:1px}
 @media(max-width:760px){.plans{grid-template-columns:1fr}}
 
 .android{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:34px;flex-wrap:wrap}
@@ -141,7 +144,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
 <main>
   <section class="hero">
     <div class="reveal">
-      <h1><span lang="fr">Votre source.<br><span class="g">Tous vos écrans.</span></span><span lang="en">Your source.<br><span class="g">Every screen.</span></span></h1>
+      <h1><span lang="fr">Votre source,<br><span class="g">sur tous vos écrans</span></span><span lang="en">Your source,<br><span class="g">on every screen</span></span></h1>
       <p class="lead">
         <span lang="fr">Profils, guide des programmes, reprise de lecture et fiches détaillées : regardez votre propre source sur Apple TV, iPhone et iPad, dans une interface claire et rapide.</span>
         <span lang="en">Profiles, programme guide, resume playback and rich detail pages: watch your own source on Apple TV, iPhone and iPad, in a clear and fast interface.</span>
@@ -166,7 +169,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   <section id="ecrans" class="feature reveal">
     <div class="text">
       <div class="kicker"><span lang="fr">Interface moderne</span><span lang="en">Modern interface</span></div>
-      <h2><span lang="fr">Pensée pour la télé.</span><span lang="en">Designed for TV.</span></h2>
+      <h2><span lang="fr">Pensée pour la télé</span><span lang="en">Designed for TV</span></h2>
       <p><span lang="fr">Un accueil clair, des affiches partout, des fiches détaillées avec résumé et distribution. Tout se fait à la télécommande, sans se perdre.</span>
          <span lang="en">A clear home screen, artwork everywhere, detail pages with synopsis and cast. Everything works with the remote, effortlessly.</span></p>
       <ul>
@@ -181,7 +184,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   <section class="feature rev reveal">
     <div class="text">
       <div class="kicker"><span lang="fr">Image et son</span><span lang="en">Picture and sound</span></div>
-      <h2><span lang="fr">La meilleure image. Le meilleur son.</span><span lang="en">The best picture. The best sound.</span></h2>
+      <h2><span lang="fr">La meilleure image et le meilleur son</span><span lang="en">The best picture and the best sound</span></h2>
       <p><span lang="fr">Un lecteur complet qui lit les formats courants jusqu'à la 4K HDR, avec Dolby Vision et le son multicanal quand votre source les propose.</span>
          <span lang="en">A complete player for common formats up to 4K HDR, with Dolby Vision and multichannel sound when your source provides them.</span></p>
       <ul>
@@ -196,7 +199,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   <section class="feature reveal">
     <div class="text">
       <div class="kicker"><span lang="fr">Tous vos écrans</span><span lang="en">All your screens</span></div>
-      <h2><span lang="fr">De la télé au téléphone.</span><span lang="en">From TV to phone.</span></h2>
+      <h2><span lang="fr">De la télé au téléphone</span><span lang="en">From TV to phone</span></h2>
       <p><span lang="fr">Commencez un film sur l'Apple TV, finissez-le sur l'iPad. Avec Premium, vos profils, favoris et reprises se synchronisent par iCloud.</span>
          <span lang="en">Start a movie on Apple TV, finish it on iPad. With Premium, your profiles, favourites and progress sync through iCloud.</span></p>
     </div>
@@ -209,7 +212,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   <section class="feature rev reveal">
     <div class="text">
       <div class="kicker"><span lang="fr">Direct et guide</span><span lang="en">Live and guide</span></div>
-      <h2><span lang="fr">Le direct, avec son guide.</span><span lang="en">Live TV, with its guide.</span></h2>
+      <h2><span lang="fr">Le direct, avec son guide</span><span lang="en">Live TV, with its guide</span></h2>
       <p><span lang="fr">Les chaînes de votre source avec le guide des programmes : ce qui passe maintenant, la suite, et des rappels pour ne rien manquer.</span>
          <span lang="en">Your source's channels with the programme guide: what's on now, what's next, and reminders so you never miss a thing.</span></p>
     </div>
@@ -219,7 +222,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   <section class="feature reveal">
     <div class="text">
       <div class="kicker"><span lang="fr">Famille</span><span lang="en">Family</span></div>
-      <h2><span lang="fr">Chacun son profil.</span><span lang="en">A profile for everyone.</span></h2>
+      <h2><span lang="fr">Chacun son profil</span><span lang="en">A profile for everyone</span></h2>
       <p><span lang="fr">Chaque membre de la maison a ses favoris, son historique et ses langues. Le contrôle parental verrouille par code les dossiers et catégories de votre choix.</span>
          <span lang="en">Everyone at home gets their own favourites, history and languages. Parental controls lock the folders and categories you choose with a code.</span></p>
       <ul>
@@ -233,7 +236,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
 
   <section id="formules" class="reveal">
     <div class="kicker"><span lang="fr">Formules</span><span lang="en">Plans</span></div>
-    <h2><span lang="fr">Gratuit. Ou Premium.</span><span lang="en">Free. Or Premium.</span></h2>
+    <h2><span lang="fr">Gratuit ou Premium, à vous de choisir</span><span lang="en">Free or Premium, your choice</span></h2>
     <div class="plans">
       <div class="plan glass">
         <h3><span lang="fr">Gratuit</span><span lang="en">Free</span></h3>
@@ -249,8 +252,11 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
       <div class="plan glass premium">
         <h3>Premium</h3>
         <div class="price"><span lang="fr">4,99 € par mois ou 49,99 € par an · une semaine d'essai gratuite</span><span lang="en">€4.99 per month or €49.99 per year · one-week free trial</span></div>
+        <div class="family-note"><span lang="fr">Un abonnement pour toute la famille</span><span lang="en">One subscription for the whole family</span></div>
         <ul>
+          <li class="family"><svg class="fam" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M2 19c0-3.3 2.7-6 6-6s6 2.7 6 6v1H2z"/><path d="M14.6 14.2c.6-.3 1.2-.4 1.9-.4 3 0 5.5 2.5 5.5 5.5V20h-6v-1c0-1.9-.5-3.5-1.4-4.8z"/></svg><span lang="fr">Partagé avec toute la famille (jusqu'à 6 personnes)</span><span lang="en">Shared with your whole family (up to 6 people)</span></li>
           <li><b>✓</b><span lang="fr">Plusieurs sources et profils</span><span lang="en">Multiple sources and profiles</span></li>
+          <li><b>✓</b><span lang="fr">Meilleure qualité choisie automatiquement (SD, HD, FHD, 4K)</span><span lang="en">Best quality picked automatically (SD, HD, FHD, 4K)</span></li>
           <li><b>✓</b><span lang="fr">Guide des programmes complet et rappels</span><span lang="en">Full programme guide and reminders</span></li>
           <li><b>✓</b><span lang="fr">Favoris illimités et dossiers personnels</span><span lang="en">Unlimited favourites and personal folders</span></li>
           <li><b>✓</b><span lang="fr">Catégories organisées et verrouillées par code</span><span lang="en">Organised, code-locked categories</span></li>
@@ -258,7 +264,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
         </ul>
       </div>
     </div>
-    <p class="small"><span lang="fr">Abonnement renouvelé automatiquement, résiliable à tout moment dans les réglages de votre compte Apple. Partage familial inclus.</span><span lang="en">Auto-renewing subscription, cancel anytime in your Apple account settings. Family Sharing included.</span></p>
+    <p class="small"><span lang="fr">Abonnement renouvelé automatiquement, résiliable à tout moment dans les réglages de votre compte Apple.</span><span lang="en">Auto-renewing subscription, cancel anytime in your Apple account settings.</span></p>
   </section>
 
   <section id="android" class="reveal">
